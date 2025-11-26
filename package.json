@@ -1,0 +1,44 @@
+{
+  "name": "lisette-js",
+  "version": "0.1.0",
+  "description": "Ergonomic LLM wrapper for TypeScript - Lisette/Claudette style API on top of AI SDK",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest",
+    "example": "tsx examples/basic.ts"
+  },
+  "keywords": [
+    "llm",
+    "ai",
+    "claude",
+    "openai",
+    "anthropic",
+    "chatbot",
+    "ai-sdk"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ai": "^5.0.0",
+    "@ai-sdk/anthropic": "^1.0.0",
+    "@ai-sdk/openai": "^1.0.0",
+    "@ai-sdk/google": "^1.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "tsx": "^4.19.0",
+    "vitest": "^2.0.0"
+  }
+}
